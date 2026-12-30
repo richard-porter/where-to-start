@@ -6,11 +6,11 @@ I asked whether AI could write a 300-page story. Soon I had an octopus sheriff l
 
 By then I had a second mystery. **Which decisions had been mine?**
 
-## Six Ways In
+## [Six Ways In](https://richard-porter.github.io/where-to-start/)
 
-[Download the reader from Internet Archive](https://archive.org/details/richard-porter-six-ways-in-2.0) · [Browse the reader files on GitHub](https://github.com/richard-porter/where-to-start/tree/gh-pages)
+[Compare passages](https://richard-porter.github.io/where-to-start/#novellas/compare/1) · [Download the reader from Internet Archive](https://archive.org/details/richard-porter-six-ways-in-2.0) · [Browse the reader files on GitHub](https://github.com/richard-porter/where-to-start/tree/gh-pages)
 
-For twelve mornings, Zeno and Claude each wrote one chapter. In *Two Novellas, One Calendar*, read a pair of passages, then reveal which choices shaped each book. The ZIP includes the two novellas, the story shelf, the map and the white paper. Open READ-ME.txt after extracting it.
+For twelve mornings, Zeno and Claude each wrote one chapter. In [*Two Novellas, One Calendar*](https://richard-porter.github.io/where-to-start/#novellas), read a pair of passages, then reveal which choices shaped each book. The ZIP includes the two novellas, the story shelf, the map and the white paper. Open READ-ME.txt after extracting it.
 
 The reading edition has separate terms in **reuse.html**. The guide license excludes all fiction and excerpts. You can read the fiction for free and share links to it.
 
@@ -20,7 +20,7 @@ The reading edition has separate terms in **reuse.html**. The guide license excl
 - **Try the [starter kit](https://github.com/richard-porter/ai-collaboration-field-guide#5-the-starter-kit).** Give your next AI conversation a few ground rules. What do you want to decide yourself?
 - **Test a [vendor’s claims](https://github.com/richard-porter/ai-safety-in-hr/blob/main/ai-vendor-scorecard.md).** Pick one safeguard and ask what evidence would show it works. Then look at the same decision [from the employee’s side](https://github.com/richard-porter/ai-safety-in-hr/blob/main/employee-rights-ai-decisions.md).
 
-## Research
+## [Research](https://richard-porter.github.io/where-to-start/#research)
 
 ### The Question Behind the Question
 
@@ -28,7 +28,7 @@ The reading edition has separate terms in **reuse.html**. The guide license excl
 
 Richard Porter’s study of 460 Claude conversations asks how early the participant began asking about the collaboration itself. The direction of the year’s trend changes when the reviewer sets uncertain cases aside.
 
-[Read the nine-page PDF](https://github.com/richard-porter/where-to-start/blob/gh-pages/release-paper.pdf) · Version 1.0 · 29 December 2026 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Read the nine-page PDF](https://richard-porter.github.io/where-to-start/release-paper.pdf) · Version 1.0 · 29 December 2026 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Find a project
 
