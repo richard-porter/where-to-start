@@ -1,5 +1,54 @@
 # Where to Start
 
+*Richard Porter · Stories and experiments with AI*
+
+I asked whether AI could write a 300-page story. Soon I had an octopus sheriff looking for his stolen arm, a French-speaking snail and a tuna who translated in haiku.
+
+By then I had a second mystery. **Which decisions had been mine?**
+
+## Six Ways In
+
+[Download the reader from Internet Archive](https://archive.org/details/richard-porter-six-ways-in-2.0) · [Browse the reader files on GitHub](https://github.com/richard-porter/where-to-start/tree/gh-pages)
+
+For twelve mornings, Zeno and Claude each wrote one chapter. In *Two Novellas, One Calendar*, read a pair of passages, then reveal which choices shaped each book. The ZIP includes the two novellas, the story shelf, the map and the white paper. Open READ-ME.txt after extracting it.
+
+The reading edition has separate terms in **reuse.html**. The guide license excludes all fiction and excerpts. You can read the fiction for free and share links to it.
+
+## Pick a starting point
+
+- **Read the [original premise](https://github.com/richard-porter/dimensional-authorship/blob/main/origin/2026-01-05-origin-event.md).** See how much of the story was already there before anyone wrote Chapter One.
+- **Try the [starter kit](https://github.com/richard-porter/ai-collaboration-field-guide#5-the-starter-kit).** Give your next AI conversation a few ground rules. What do you want to decide yourself?
+- **Test a [vendor’s claims](https://github.com/richard-porter/ai-safety-in-hr/blob/main/ai-vendor-scorecard.md).** Pick one safeguard and ask what evidence would show it works. Then look at the same decision [from the employee’s side](https://github.com/richard-porter/ai-safety-in-hr/blob/main/employee-rights-ai-decisions.md).
+
+## Research
+
+### The Question Behind the Question
+
+*When did the assistant become part of the question?*
+
+Richard Porter’s study of 460 Claude conversations asks how early the participant began asking about the collaboration itself. The direction of the year’s trend changes when the reviewer sets uncertain cases aside.
+
+[Read the nine-page PDF](https://github.com/richard-porter/where-to-start/blob/gh-pages/release-paper.pdf) · Version 1.0 · 29 December 2026 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Find a project
+
+### Writing and everyday use
+
+- [Dimensional Authorship](https://github.com/richard-porter/dimensional-authorship) · Follow a story from premise to revision and examine the choices that shaped it.
+- [AI Collaboration Field Guide](https://github.com/richard-porter/ai-collaboration-field-guide) · Try a way to keep your judgment in the conversation.
+- [Negative Space Mapper](https://github.com/richard-porter/negative-space-mapper) · Find a missing comparison, perspective or assumption in a plan.
+
+### Decisions and safeguards
+
+- [AI Safety in HR](https://github.com/richard-porter/ai-safety-in-hr) · Evaluate a workplace tool or open the [developer briefing](https://github.com/richard-porter/ai-safety-in-hr/blob/main/developer-briefing.md).
+- [Frozen Kernel](https://github.com/richard-porter/frozen-kernel) · Explore rules for when an AI system should stop. Parents can start with the [proposed family safeguards](https://github.com/richard-porter/frozen-kernel/blob/main/addendum-b-parental-control.md).
+- [Safety Ledgers](https://github.com/richard-porter/safety-ledgers/blob/main/safety-ledgers-README.md) · Check whether a feature includes a specific safeguard.
+- [Trust Chain Protocol](https://github.com/richard-porter/trust-chain-protocol) · Follow what happens when one AI system hands a task to another.
+
+---
+
+## September 2026 guide
+
 Public hub for Richard Porter's free work on safe, sovereign human–AI collaboration.
 
 This is the front door to the ecosystem.
@@ -151,7 +200,7 @@ Read this first if you want a usable example of the tool layer.
 
 ### 7. If you want to build judgment through structured practice
 
-## [Sovereign Thinking Tools](https://github.com/richard-porter/ai-collaboration-field-guide/tree/main/sovereign-thinking-tools)
+## [Sovereign Thinking Tools](https://github.com/richard-porter/ai-collaboration-field-guide/blob/main/sovereign-thinking-tools/%20sovereign-thinking-tools-README.md)
 
 The developmental tools layer, housed inside the Field Guide repository.
 
