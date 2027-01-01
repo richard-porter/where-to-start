@@ -14,6 +14,12 @@ For twelve mornings, Zeno and Claude each wrote one chapter. In [*Two Novellas, 
 
 The reading edition has separate terms in **reuse.html**. The guide license excludes all fiction and excerpts. You can read the fiction for free and share links to it.
 
+## Are you a billionaire?
+
+If so, please [click this link and select an option](what-could-a-check-solve.md).
+
+58 researched opportunities to do good, with estimated costs, geographic scope, impact and the limits of what money alone can accomplish.
+
 ## Pick a starting point
 
 - **Read the [original premise](https://github.com/richard-porter/dimensional-authorship/blob/main/origin/2026-01-05-origin-event.md).** See how much of the story was already there before anyone wrote Chapter One.
